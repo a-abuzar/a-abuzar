@@ -8,6 +8,8 @@
 </p>
 
 <p align="center">
+  <a href="https://a-abuzar.github.io/">Portfolio</a>
+  &nbsp;&middot;&nbsp;
   <a href="https://linkedin.com/in/a-abuzar">LinkedIn</a>
   &nbsp;&middot;&nbsp;
   <a href="https://leetcode.com/a-abuzar">LeetCode</a>
@@ -52,7 +54,6 @@ A COVID-19 chest CT scan screening web app. Checks whether an uploaded image is 
 ## More Projects
 
 - **[KMRL Induction Planner](https://github.com/a-abuzar/kmrl-uio):** Daily train scheduling prototype for Kochi Metro Rail with conflict checks and what-if simulations. *(Python · FastAPI · OR-Tools · React)*
-- **[PauliZero](https://github.com/a-abuzar/paulizero):** Turns Boolean logic expressions into step-by-step quantum gate diagrams in the browser. *(TypeScript · React · Express)*
 
 <br />
 
