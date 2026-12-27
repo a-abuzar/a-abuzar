@@ -33,9 +33,9 @@ A Chrome extension that replaces inconsistent code fonts across websites with Je
 
 <br />
 
-**[Whims](https://github.com/a-abuzar/whims)**<br />
-A Windows desktop dictionary utility that runs in the system tray. Highlight any word in any app and press `Ctrl+Shift+D` to see its meaning in a small borderless popup right next to your cursor.<br />
-*Python · CustomTkinter · NLTK · PyInstaller*
+**[Catppuccin for LeetCode](https://github.com/a-abuzar/catppuccin-for-leetcode)**<br />
+A standalone browser extension that brings Catppuccin themes to LeetCode on Chrome and Firefox, with no Stylus required. Includes all four flavors, 14 accent colors, native Monaco Editor theming, and flicker-free loading.<br />
+*TypeScript · CSS · Manifest V3 · Monaco Editor*
 
 <br />
 
