@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-label="Abuzar A. — Software that feels obvious once you use it.">
+  <defs>
+    <radialGradient id="ambient" cx="84%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#2997ff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#111317" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#2997ff" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1f27" />
+      <stop offset="100%" stop-color="#14171d" />
+    </linearGradient>
+    <linearGradient id="gridFade" x1="35%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#f5f5f7" fill-opacity="0.12" />
+    </pattern>
+    <mask id="dotsMask">
+      <rect x="0" y="0" width="880" height="272" fill="url(#gridFade)" />
+    </mask>
+    <clipPath id="outerClip">
+      <rect x="0.5" y="0.5" width="879" height="271" rx="16" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="879" height="271" rx="16" fill="#111317" stroke="#262b33" stroke-width="1" />
+
+  <g clip-path="url(#outerClip)">
+    <!-- Subtle ambient glow and fading dot grid -->
+    <rect x="0" y="0" width="880" height="272" fill="url(#ambient)" />
+    <rect x="0" y="0" width="880" height="272" fill="url(#dots)" mask="url(#dotsMask)" />
+    <!-- Top inner gleam -->
+    <line x1="16" y1="1.2" x2="864" y2="1.2" stroke="url(#topEdge)" stroke-width="1" />
+  </g>
+
+  <!-- Left column: Editorial intro -->
+  <circle cx="52" cy="54" r="3.5" fill="#2997ff" />
+  <circle cx="52" cy="54" r="7" fill="#2997ff" fill-opacity="0.18" />
+  <text x="68" y="58" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#9ba3b0">ABUZAR A.  ·  SOFTWARE &amp; INTERFACES</text>
+
+  <text x="48" y="114" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f5f5f7">Software that feels</text>
+  <text x="48" y="162" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f5f5f7">obvious once you use it.</text>
+
+  <text x="48" y="204" class="sans" font-size="15.5" font-weight="400" fill="#a1a8b3">Practical AI tools, offline-first utilities, and calm interfaces.</text>
+  <text x="48" y="227" class="sans" font-size="15.5" font-weight="400" fill="#7d8590">Simple systems, quiet speed, and zero clutter.</text>
+
+  <!-- Right column: Minimal spec card -->
+  <g transform="translate(568, 44)">
+    <!-- Soft outer ring / shadow -->
+    <rect x="-1" y="3" width="266" height="186" rx="13" fill="#000000" fill-opacity="0.35" />
+    <!-- Card body -->
+    <rect x="0" y="0" width="264" height="184" rx="12" fill="url(#cardSheen)" stroke="#30363d" stroke-width="1" />
+    <!-- Subtle inner top highlight -->
+    <line x1="14" y1="1" x2="250" y2="1" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+
+    <!-- Header bar -->
+    <circle cx="18" cy="20" r="3.2" fill="#3a414d" />
+    <circle cx="30" cy="20" r="3.2" fill="#3a414d" />
+    <circle cx="42" cy="20" r="3.2" fill="#3a414d" />
+    <text x="246" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#7d8590">craft.spec</text>
+    <line x1="1" y1="36" x2="263" y2="36" stroke="#262b33" stroke-width="1" />
+
+    <!-- Spec rows -->
+    <text x="20" y="62" class="mono" font-size="11.5" fill="#7d8590">focus</text>
+    <text x="244" y="62" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">ai · tools · ui</text>
+    <line x1="20" y1="74" x2="244" y2="74" stroke="#22272f" stroke-width="1" />
+
+    <text x="20" y="94" class="mono" font-size="11.5" fill="#7d8590">defaults</text>
+    <text x="244" y="94" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">local-first</text>
+    <line x1="20" y1="106" x2="244" y2="106" stroke="#22272f" stroke-width="1" />
+
+    <text x="20" y="126" class="mono" font-size="11.5" fill="#7d8590">telemetry</text>
+    <text x="244" y="126" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#2997ff">none</text>
+
+    <!-- Bottom keycap bar -->
+    <line x1="1" y1="144" x2="263" y2="144" stroke="#262b33" stroke-width="1" />
+    <circle cx="23" cy="164" r="3" fill="#3fb950" />
+    <text x="33" y="167.5" class="mono" font-size="10.5" fill="#9ba3b0">shipping</text>
+
+    <!-- Keycaps nod to keyboard-first tools -->
+    <g transform="translate(154, 154)">
+      <rect x="0" y="0" width="32" height="19" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <text x="16" y="13" text-anchor="middle" class="mono" font-size="9.5" fill="#9ba3b0">Ctrl</text>
+      <rect x="36" y="0" width="36" height="19" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <text x="54" y="13" text-anchor="middle" class="mono" font-size="9.5" fill="#9ba3b0">Shift</text>
+      <rect x="76" y="0" width="18" height="19" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <text x="85" y="13" text-anchor="middle" class="mono" font-size="9.5" fill="#e6edf3">D</text>
+    </g>
+  </g>
+</svg>
